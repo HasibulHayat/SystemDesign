@@ -1,11 +1,9 @@
-# Lesson 1 --- Introduction to APIs
+<br>
 
-**Phase 2: Core System Design Components**\
-**Module 1: API and Application Architecture**\
-**Estimated study time:** 2--3 hours\
-**Level:** Beginner
+# Lesson 1 - Introduction to APIs
 
-------------------------------------------------------------------------
+<br>
+<br>
 
 ## 1. What you should learn
 
@@ -23,7 +21,7 @@ By the end of this lesson, you should be able to:
 The goal is not to memorize terminology. The goal is to understand what
 happens when one application asks another application to do something.
 
-------------------------------------------------------------------------
+<br>
 
 ## 2. What is an API?
 
@@ -62,7 +60,7 @@ server. It is the interface through which software components
 communicate. The server-side code behind the API may read a database,
 call another service, or perform calculations.
 
-------------------------------------------------------------------------
+<br>
 
 ## 3. The client--server model
 
@@ -112,7 +110,7 @@ No. A client can be:
 
 A server can also act as a client when it calls another service's API.
 
-------------------------------------------------------------------------
+<br>
 
 ## 4. What happens during an API request?
 
@@ -175,7 +173,7 @@ it."
 The client and server do not need to be written in the same programming
 language. They only need to follow the same API contract.
 
-------------------------------------------------------------------------
+<br>
 
 ## 5. What is an endpoint?
 
@@ -184,12 +182,14 @@ makes a capability available.
 
 Imagine an online store API:
 
+```
   Purpose                     Example endpoint
   --------------------------- -----------------------
   Get all products            `GET /products`
   Get one product             `GET /products/42`
   Create an order             `POST /orders`
   Get one customer's orders   `GET /users/7/orders`
+```
 
 The path identifies the resource or collection involved. The HTTP method
 indicates what action is being requested.
@@ -212,7 +212,7 @@ Examples include:
 In a REST-style API, resources are commonly represented by nouns in the
 URL, such as `/products` or `/orders/42`.
 
-------------------------------------------------------------------------
+<br>
 
 ## 6. HTTP methods: what action are you asking for?
 
@@ -220,7 +220,7 @@ HTTP is a communication protocol commonly used by web APIs. An HTTP
 method tells the server the kind of operation the client wants to
 perform.
 
-  -----------------------------------------------------------------------
+```
   Method                  Common meaning          Example
   ----------------------- ----------------------- -----------------------
   `GET`                   Read or retrieve data   Get product 42
@@ -236,7 +236,7 @@ perform.
                           resource                name
 
   `DELETE`                Delete a resource       Delete a saved address
-  -----------------------------------------------------------------------
+```
 
 For now, remember the common intent of each method. We will study HTTP
 behavior and API design more carefully in Lesson 2.
@@ -276,14 +276,14 @@ Do not assume that every `POST` is idempotent. Repeating a create-order
 request might create two orders unless the API has a mechanism such as
 an idempotency key.
 
-------------------------------------------------------------------------
+<br>
 
 ## 7. HTTP status codes: what happened?
 
 The server uses a status code to communicate the broad result of the
 request.
 
-  -----------------------------------------------------------------------------
+```
   Code                          Meaning                 Typical example
   ----------------------------- ----------------------- -----------------------
   `200 OK`                      Request succeeded       Product details
@@ -319,7 +319,7 @@ request.
   `503 Service Unavailable`     Service is temporarily  Service is overloaded
                                 unable to handle the    or under maintenance
                                 request                 
-  -----------------------------------------------------------------------------
+```
 
 A useful way to remember the groups:
 
@@ -331,7 +331,7 @@ A useful way to remember the groups:
 A status code does not usually explain everything. The response body may
 contain a useful error message or machine-readable error code.
 
-------------------------------------------------------------------------
+<br>
 
 ## 8. Headers, parameters, and request bodies
 
@@ -406,7 +406,7 @@ The JSON object is the request body.
 
 ### Quick comparison
 
-  -----------------------------------------------------------------------------
+```
   Part                    Main purpose            Example
   ----------------------- ----------------------- -----------------------------
   Path                    Identifies the resource `/products/42`
@@ -419,13 +419,13 @@ The JSON object is the request body.
 
   Body                    Sends the main          `{"quantity": 2}`
                           submitted data          
-  -----------------------------------------------------------------------------
+```
 
 Never put passwords or secret tokens in a URL query string. URLs can be
 recorded in browser history, server logs, analytics, and other places.
 Use appropriate secure headers and HTTPS for sensitive credentials.
 
-------------------------------------------------------------------------
+<br>
 
 ## 9. JSON: a common API data format
 
@@ -488,7 +488,7 @@ objects.
 For example, a backend may serialize an order object into JSON before
 returning it to a mobile app.
 
-------------------------------------------------------------------------
+<br>
 
 ## 10. A complete example: creating an order
 
@@ -550,7 +550,7 @@ Content-Type: application/json
 The client can use the status code and error code to decide what to show
 the user.
 
-------------------------------------------------------------------------
+<br>
 
 ## 11. Try an API yourself
 
@@ -605,7 +605,7 @@ For each request, identify:
 6.  Whether the request sent path parameters, query parameters, headers,
     or a body.
 
-------------------------------------------------------------------------
+<br>
 
 ## 12. Common beginner misunderstandings
 
@@ -634,7 +634,7 @@ For each request, identify:
     No. Clear error responses are an important part of a well-designed
     API.
 
-------------------------------------------------------------------------
+<br>
 
 ## 13. Interview questions
 
@@ -717,7 +717,7 @@ service's API.
 succeeded and what went wrong when it failed. This lets clients respond
 appropriately and makes APIs easier to debug and integrate.
 
-------------------------------------------------------------------------
+<br>
 
 ## 14. Practice questions
 
@@ -833,7 +833,7 @@ Record:
 Then send the sample POST request from Section 11 and inspect its
 response.
 
-------------------------------------------------------------------------
+<br>
 
 ## 15. Answer key for practice questions
 
@@ -901,7 +901,7 @@ The exact response details can vary over time, but the request should
 retrieve a sample post. Inspect the actual status, headers, and JSON
 returned by the service rather than guessing them.
 
-------------------------------------------------------------------------
+<br>
 
 ## 16. Lesson summary
 
@@ -919,18 +919,4 @@ You should now understand these core ideas:
 -   The backend implementation behind an API may use databases and other
     services.
 
-### Before moving to Lesson 2
-
-Make sure you can do these without looking at the lesson:
-
--   Explain an API using your own example.
--   Draw the client-to-server request/response flow.
--   Identify method, path, query parameters, headers, and body in a
-    request.
--   Choose a reasonable method and status code for a simple scenario.
--   Read a small JSON response.
--   Make one GET request using Postman or `curl`.
-
-**Next lesson:** HTTP Fundamentals for API Design --- we will go deeper
-into HTTP request/response structure, safe and idempotent methods, `PUT`
-vs `PATCH`, error design, timeouts, retries, and idempotency keys.
+<br>
