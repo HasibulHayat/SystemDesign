@@ -1,10 +1,8 @@
-# Lesson 5 --- gRPC and Protocol Buffers (Easy Version)
+<br>
 
-**Phase 2: Backend Architecture & Core System Components**\
-**Module 1: API and Application Architecture**\
-**Estimated study time:** 2--3 hours\
-**Level:** Beginner --- step-by-step explanations
+# Lesson 5 - gRPC and Protocol Buffers
 
+<br>
 <br>
 
 ## Before we start: the big picture
@@ -25,7 +23,7 @@ One way for services to communicate is **gRPC**.
 
 Remember these three things:
 
-  -----------------------------------------------------------------------
+```
   Name                                Simple meaning
   ----------------------------------- -----------------------------------
   gRPC                                A way for one service to ask
@@ -36,7 +34,7 @@ Remember these three things:
 
   HTTP/2                              The network protocol gRPC commonly
                                       uses to carry the communication
-  -----------------------------------------------------------------------
+```
 
 That's the whole lesson in one table. Now let's understand each part
 slowly.
@@ -185,10 +183,12 @@ Think of sending a parcel:
 
 ### gRPC and Protobuf are not the same thing
 
+```
   Technology   Its job
   ------------ -----------------------------------
   gRPC         Handles the remote communication
   Protobuf     Defines and packages the messages
+```
 
 Think of gRPC as the delivery service and Protobuf as the standard form
 or package being delivered.
@@ -356,6 +356,7 @@ Protobuf message format.
 
 ### 4.5 Common data types
 
+```
   Type       Simple meaning             Example
   ---------- -------------------------- ------------------------
   `string`   Text                       `"Keyboard"`
@@ -365,6 +366,7 @@ Protobuf message format.
   `double`   Decimal number             `79.99`
   `float`    Decimal number             `3.5`
   `bytes`    Raw binary data            File or binary content
+```
 
 You don't need to memorize all of them today. Start with `string`,
 `bool`, `int32`, `int64`, and `double`.
@@ -617,12 +619,14 @@ messages as they become available.
 
 ### The easiest way to remember all four
 
+```
   Pattern                     Client sends   Server sends
   ------------------------- -------------- --------------
   Unary                                  1              1
   Server streaming                       1           Many
   Client streaming                    Many              1
   Bidirectional streaming             Many           Many
+```
 
 **Memory trick:**
 
@@ -723,7 +727,7 @@ It commonly uses Protobuf messages and HTTP/2.
 
 ### Comparison
 
-  -----------------------------------------------------------------------
+```
   Area              REST              GraphQL           gRPC
   ----------------- ----------------- ----------------- -----------------
   Main idea         Work with         Ask for specific  Call remote
@@ -738,7 +742,7 @@ It commonly uses Protobuf messages and HTTP/2.
 
   Common use        Public APIs       Flexible frontend Backend service
                                       data              communication
-  -----------------------------------------------------------------------
+```
 
 ### Can they work together?
 
@@ -776,6 +780,7 @@ A remote call can fail because:
 
 gRPC uses status codes to describe what happened.
 
+```
   Status                Simple meaning
   --------------------- ---------------------------------------------------
   `OK`                  Everything worked
@@ -786,6 +791,7 @@ gRPC uses status codes to describe what happened.
   `UNAVAILABLE`         The service is currently unavailable
   `DEADLINE_EXCEEDED`   The call took too long
   `INTERNAL`            Something unexpected went wrong inside the server
+```
 
 You don't need to memorize every code today. Understand what the common
 ones mean.
@@ -877,10 +883,12 @@ For example:
 -   An unrelated service may not be allowed to access payment
     operations.
 
+```
   Term             Question
   ---------------- -----------------------------
   Authentication   Who are you?
   Authorization    What are you allowed to do?
+```
 
 <br>
 
@@ -1396,27 +1404,3 @@ Also remember:
 -   Field numbers must not be changed or reused casually.
 
 <br>
-
-## 18. Check whether you are ready to move on
-
-You do not need to memorize every Protobuf type or status code. First,
-make sure you can explain these ideas simply.
-
--   [ ] I can explain gRPC without reading the definition.
--   [ ] I understand the difference between gRPC and Protobuf.
--   [ ] I know what a `.proto` file is used for.
--   [ ] I can read a simple message and identify its fields.
--   [ ] I understand what a service and RPC method are.
--   [ ] I can explain the four communication patterns with examples.
--   [ ] I understand why gRPC commonly uses HTTP/2.
--   [ ] I can explain why a timeout does not always mean an operation
-    failed.
--   [ ] I understand why payment retries need duplicate protection.
--   [ ] I know why Protobuf field numbers should not be reused.
-
-**Next lesson:** Lesson 6 --- Monolithic Architecture.
-
-**Study tip:** Don't try to memorize the code. Read the stock-checking
-example again and explain the flow out loud: the Order Service asks,
-gRPC carries the call, Protobuf defines the message, the Inventory
-Service checks stock, and the answer comes back.
