@@ -1,4 +1,9 @@
+<br>
+
 # Lesson 8: Reverse Proxy and Nginx
+
+<br>
+<br>
 
 ## What You Will Learn
 
@@ -15,7 +20,7 @@ By the end of this lesson, you should be able to:
 -   Explain the difference between a reverse proxy, a load balancer, and
     an API gateway.
 
-`<br>`
+<br>
 
 ## 1. The Big Picture
 
