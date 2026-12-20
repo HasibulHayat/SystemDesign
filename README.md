@@ -28,10 +28,10 @@ A structured learning repository covering software fundamentals, backend archite
 SystemDesign/
 │
 ├── 01. Fundamentals/
-│   ├── 01. Lesson 1.1 Understanding Application Components.md
-│   ├── 02. Lesson 1.2 How Computers Communicate.md
-│   ├── 03. Lesson 1.3 Operating Systems & Computer Fundamentals.md
-│   └── 04. Lesson 1.4 Software Architecture Fundamentals.md
+│   ├── 01. Lesson 1 Understanding Application Components.md
+│   ├── 02. Lesson 2 How Computers Communicate.md
+│   ├── 03. Lesson 3 Operating Systems & Computer Fundamentals.md
+│   └── 04. Lesson 4 Software Architecture Fundamentals.md
 │
 ├── 02. Backend Architecture & Core System Components/
 │   ├── 01. Lesson 1 Introduction to APIs.md
@@ -71,11 +71,11 @@ SystemDesign/
 │   └── 03. Lesson 3 File Upload & Media Delivery Architecture.md
 │
 └── 08. Integration and System Design Practice/
-    ├── lesson_26_putting_components_together.md
-    ├── lesson_27_scalability_and_performance_basics.md
-    ├── lesson_28_reliability_and_failure_handling.md
-    ├── lesson_29_observability_fundamentals.md
-    └── lesson_30_architecture_tradeoffs_and_design_decisions.md
+    ├── 01. Lesson 1 Putting Components Together.md
+    ├── 02. Lesson 2 Scalability & Performance Basics.md
+    ├── 03. Lesson 3 Reliability & Failure Handling.md
+    ├── 04. Lesson 4 Observability Fundamentals.md
+    └── 05. Lesson 5 Architecture Tradeoffs & Design Decisions.md
 ```
 
 <br>
