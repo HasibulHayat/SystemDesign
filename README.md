@@ -3,13 +3,6 @@
 # System Design
 
 <br>
-<br>
-
-A structured learning repository covering software fundamentals, backend architecture, traffic management, caching, messaging, API security, real-time communication, storage, and system design practice.
-
-The repository is organized into eight modules. Follow them in order, starting with **01. Fundamentals** and finishing with **08. Integration and System Design Practice**.
-
-<br>
 
 ## Learning Roadmap
 
