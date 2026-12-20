@@ -2,6 +2,8 @@
 
 # System Design
 
+A structured learning repository covering software fundamentals, backend architecture, traffic management, caching, messaging, API security, real-time communication, storage, and system design practice.
+
 <br>
 
 ## Learning Roadmap
